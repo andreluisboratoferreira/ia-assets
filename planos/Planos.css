@@ -1,0 +1,100 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #191d17;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Poppins', sans-serif;
+}
+
+
+.planos {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.escola,
+.mensal {
+    background-color: #5d5f5c;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    height: 400px;
+    width: 315px;
+    padding: 20px;
+    border: 3px solid #ffffff;
+    border-radius: 10px;
+    transition: .3s ease;
+}
+
+
+.escola:hover,
+.mensal:hover {
+    transform: scale(1.04);
+    border-color: #6640e9;
+    box-shadow: 0 0 20px rgba(102, 64, 233, 0.5);
+}
+
+
+.title {
+    color: #ffffff;
+    font-size: 30px;
+}
+
+
+.descricao {
+    color: #ffffff;
+}
+
+
+.vantagens {
+    color: #ffffff;
+    font-weight: bold;
+}
+
+
+.vantagens-txt {
+    color: #ffffff;
+    line-height: 1.5;
+}
+
+
+.preco {
+    color: #ffffff;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+
+.btn {
+    margin-top: auto;
+    height: 50px;
+    width: 100%;
+    background-color: rgb(74, 126, 126);
+    border: 3px solid #ffffff;
+    color: #ffffff;
+    border-radius: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .3s;
+}
+
+
+.btn:hover {
+    background-color: #6640e9;
+    transform: scale(1.05);
+}
+
+.reais {
+    height: 50px;
+}
